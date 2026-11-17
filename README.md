@@ -1,12 +1,10 @@
-<h1 align="center"> Hi ! <img src="https://emojis.slackmojis.com/emojis/images/1593555389/9579/blob_excited.gif?1593555389" width="30"/> I'm Manu!</h1>
+<h1 align="center"> Hi ! I'm Manu!</h1>
 <!-- ### Hi there 👋, I'm Manu  -->
 
 
 
 ### Integrations & Product Lead 
-### - 🔭 Currently Leading Interoperability with real-time data facilitation
-### - 🌱 Love Building stufff - Open for Collaborations 
-### - 👯 Willing to contribute in Opensource development Projects
+### I Build Stuff
 
 
 ### 🤝 Connect with Me :
