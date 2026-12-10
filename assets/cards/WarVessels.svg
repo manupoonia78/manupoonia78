@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 210" width="420" height="210" role="img" aria-label="War Vessels: A real-time multiplayer naval battle in the browser.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070A0F"/><stop offset="1" stop-color="#0E151E"/></linearGradient>
+  <radialGradient id="g1"><stop offset="0" stop-color="#38BDF8" stop-opacity=".38"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+  <radialGradient id="core"><stop offset="0" stop-color="#34D399" stop-opacity=".9"/><stop offset=".55" stop-color="#38BDF8" stop-opacity=".35"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+  <clipPath id="cc"><rect width="420" height="210" rx="18"/></clipPath>
+</defs>
+<style>
+  @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(-30px,20px)}}
+  @keyframes spin{to{transform:rotate(360deg)}}@keyframes breathe{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.18);opacity:0}}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}@keyframes flow{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+  @keyframes draw{0%{stroke-dasharray:0 100}40%,100%{stroke-dasharray:100 0}}@keyframes write{from{stroke-dasharray:0 100}to{stroke-dasharray:100 0}}
+  @keyframes ecg{0%{stroke-dasharray:0 100;stroke-dashoffset:0}50%{stroke-dasharray:100 0;stroke-dashoffset:0}100%{stroke-dasharray:100 0;stroke-dashoffset:-100}}
+  @keyframes scan{0%{transform:translateY(0)}50%{transform:translateY(250px)}100%{transform:translateY(0)}}
+  @keyframes scanx{0%,100%{transform:translateY(-70px)}50%{transform:translateY(70px)}}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-120px)}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  @keyframes packet{from{offset-distance:0%;opacity:0}20%{opacity:1}to{offset-distance:100%;opacity:0}}
+  @keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}@keyframes focus{0%,100%{transform:scale(1)}50%{transform:scale(.9)}}
+  .b1{animation:drift 12s ease-in-out infinite}.spin{animation:spin 12s linear infinite}.breathe{animation:breathe 3.2s ease-out infinite}
+  .blink{animation:blink 2.4s ease-in-out infinite}.flow{animation:flow 2.6s linear infinite}.draw{animation:draw 3.5s ease-in-out infinite alternate}
+  .write{animation:write 1.1s ease-out both}.ecg{animation:ecg 3s ease-in-out infinite}.scan{animation:scan 4s ease-in-out infinite}
+  .scanx{animation:scanx 3.6s ease-in-out infinite}.slide{animation:slide 4s linear infinite}.bob{animation:bob 3.4s ease-in-out infinite}
+  .packet{animation:packet 2.6s linear infinite}.type{animation:type .8s steps(22) both}.focus{animation:focus 3s ease-in-out infinite;transform-origin:0 0}
+  .m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#cc)">
+  <rect width="420" height="210" fill="url(#bg)"/>
+  <circle cx="370" cy="40" r="170" fill="url(#g1)" class="b1"/>
+  <g transform="translate(345 105) scale(.42)" opacity=".95">
+  <clipPath id="wv"><circle cx="0" cy="0" r="140"/></clipPath>
+  <circle cx="0" cy="0" r="140" fill="url(#core)" fill-opacity=".25" stroke="#fff" stroke-opacity=".1"/>
+  <g clip-path="url(#wv)"><path d="M-360 10 Q-345 -2 -330 10 T-300 10 Q-285 -2 -270 10 T-240 10 Q-225 -2 -210 10 T-180 10 Q-165 -2 -150 10 T-120 10 Q-105 -2 -90 10 T-60 10 Q-45 -2 -30 10 T0 10 Q15 -2 30 10 T60 10 Q75 -2 90 10 T120 10 Q135 -2 150 10 T180 10 Q195 -2 210 10 T240 10 Q255 -2 270 10 T300 10 Q315 -2 330 10 T360 10 Q375 -2 390 10 T420 10 Q435 -2 450 10 T480 10 Q495 -2 510 10 T540 10 Q555 -2 570 10 T600 10 Q615 -2 630 10 T660 10 Q675 -2 690 10 T720 10 Q735 -2 750 10 T780 10 Q795 -2 810 10 T840 10 Q855 -2 870 10 T900 10 Q915 -2 930 10 T960 10 Q975 -2 990 10 T1020 10 Q1035 -2 1050 10 T1080 10 Q1095 -2 1110 10 T1140 10" fill="none" stroke="#38BDF8" stroke-opacity="0.9" stroke-width="2.5" class="slide" style="animation-duration:4s"/><path d="M-360 40 Q-345 31 -330 40 T-300 40 Q-285 31 -270 40 T-240 40 Q-225 31 -210 40 T-180 40 Q-165 31 -150 40 T-120 40 Q-105 31 -90 40 T-60 40 Q-45 31 -30 40 T0 40 Q15 31 30 40 T60 40 Q75 31 90 40 T120 40 Q135 31 150 40 T180 40 Q195 31 210 40 T240 40 Q255 31 270 40 T300 40 Q315 31 330 40 T360 40 Q375 31 390 40 T420 40 Q435 31 450 40 T480 40 Q495 31 510 40 T540 40 Q555 31 570 40 T600 40 Q615 31 630 40 T660 40 Q675 31 690 40 T720 40 Q735 31 750 40 T780 40 Q795 31 810 40 T840 40 Q855 31 870 40 T900 40 Q915 31 930 40 T960 40 Q975 31 990 40 T1020 40 Q1035 31 1050 40 T1080 40 Q1095 31 1110 40 T1140 40" fill="none" stroke="#34D399" stroke-opacity="0.7" stroke-width="2.5" class="slide" style="animation-duration:6s"/><path d="M-360 70 Q-345 63 -330 70 T-300 70 Q-285 63 -270 70 T-240 70 Q-225 63 -210 70 T-180 70 Q-165 63 -150 70 T-120 70 Q-105 63 -90 70 T-60 70 Q-45 63 -30 70 T0 70 Q15 63 30 70 T60 70 Q75 63 90 70 T120 70 Q135 63 150 70 T180 70 Q195 63 210 70 T240 70 Q255 63 270 70 T300 70 Q315 63 330 70 T360 70 Q375 63 390 70 T420 70 Q435 63 450 70 T480 70 Q495 63 510 70 T540 70 Q555 63 570 70 T600 70 Q615 63 630 70 T660 70 Q675 63 690 70 T720 70 Q735 63 750 70 T780 70 Q795 63 810 70 T840 70 Q855 63 870 70 T900 70 Q915 63 930 70 T960 70 Q975 63 990 70 T1020 70 Q1035 63 1050 70 T1080 70 Q1095 63 1110 70 T1140 70" fill="none" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="2.5" class="slide" style="animation-duration:8s"/><path d="M-360 100 Q-345 95 -330 100 T-300 100 Q-285 95 -270 100 T-240 100 Q-225 95 -210 100 T-180 100 Q-165 95 -150 100 T-120 100 Q-105 95 -90 100 T-60 100 Q-45 95 -30 100 T0 100 Q15 95 30 100 T60 100 Q75 95 90 100 T120 100 Q135 95 150 100 T180 100 Q195 95 210 100 T240 100 Q255 95 270 100 T300 100 Q315 95 330 100 T360 100 Q375 95 390 100 T420 100 Q435 95 450 100 T480 100 Q495 95 510 100 T540 100 Q555 95 570 100 T600 100 Q615 95 630 100 T660 100 Q675 95 690 100 T720 100 Q735 95 750 100 T780 100 Q795 95 810 100 T840 100 Q855 95 870 100 T900 100 Q915 95 930 100 T960 100 Q975 95 990 100 T1020 100 Q1035 95 1050 100 T1080 100 Q1095 95 1110 100 T1140 100" fill="none" stroke="#34D399" stroke-opacity="0.35" stroke-width="2.5" class="slide" style="animation-duration:10s"/></g>
+  <circle cx="0" cy="0" r="140" fill="none" stroke="#38BDF8" stroke-opacity=".5"/>
+  <path d="M0 -140 V140 M-140 0 H140" stroke="#fff" stroke-opacity=".08"/>
+  <path d="M0 0 L0 -140" stroke="#34D399" stroke-width="2.5" class="spin" style="transform-origin:0px 0px;animation-duration:5s"/>
+  <circle cx="52" cy="-48" r="6" fill="#F87171" class="blink"/></g>
+  
+  <text x="24" y="62" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#F0F6FC" letter-spacing="-.5">War Vessels</text>
+  <text x="24" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="15" fill="#9AA4B2">A real-time multiplayer naval battle in</text><text x="24" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="15" fill="#9AA4B2">the browser.</text>
+  <circle cx="30" cy="186" r="6" fill="#F1E05A"/><text x="44" y="191" class="m" font-size="13" fill="#C9D1D9">JavaScript</text>
+  <text x="396" y="191" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#38BDF8">View →</text>
+  <rect x="0" y="207" width="420" height="3" fill="url(#edge)"/>
+</g>
+<rect x=".75" y=".75" width="418.5" height="208.5" rx="17.5" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="1.5"/>
+</svg>
